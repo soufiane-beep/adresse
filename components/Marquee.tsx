@@ -1,6 +1,6 @@
 export default function Marquee() {
   const text =
-    "Brunch fait maison ✦ Lun–Ven 9h–17h · Week-end 10h–17h ✦ Café de spécialité ✦ Liège ✦ Produits frais ✦ ";
+    "Brunch fait maison ✦ Lun, Mer–Ven 9h–17h · Week-end 10h–17h ✦ Fermé le mardi ✦ Café de spécialité ✦ Liège ✦ Produits frais ✦ ";
 
   return (
     <div className="bg-ember overflow-hidden py-3 select-none">

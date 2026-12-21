@@ -7,7 +7,7 @@ import Image from "next/image";
 const pillars = [
   { label: "Fait maison", sub: "Chaque jour" },
   { label: "Café de spécialité", sub: "Artisanal" },
-  { label: "Lun–Ven", sub: "9h–17h" },
+  { label: "Lun, Mer–Ven", sub: "9h–17h · Fermé le mardi" },
   { label: "Week-end", sub: "10h–17h" },
   { label: "Soirées", sub: "De retour bientôt" },
 ];

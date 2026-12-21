@@ -22,7 +22,7 @@ const jost = Jost({
 });
 
 const description =
-  "Brunch fait maison et café de spécialité à Liège (Grivegnée). Carte du soir aux saveurs marocaines le vendredi et samedi, options sans gluten. Lun–Ven 9h–17h · Week-end 10h–17h.";
+  "Brunch fait maison et café de spécialité à Liège (Grivegnée). Carte du soir aux saveurs marocaines le vendredi et samedi, options sans gluten. Lun, Mer–Ven 9h–17h · Week-end 10h–17h · Fermé le mardi.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

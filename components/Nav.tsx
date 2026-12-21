@@ -25,19 +25,25 @@ function lerp(from: readonly number[], to: readonly number[], t: number) {
   return `rgb(${Math.round(from[0] + (to[0] - from[0]) * t)}, ${Math.round(from[1] + (to[1] - from[1]) * t)}, ${Math.round(from[2] + (to[2] - from[2]) * t)})`;
 }
 
+// Fermé le mardi (getDay() === 2)
+const CLOSED_DAY = 2;
+
 function getOpenStatus(): { isOpen: boolean; label: string } {
   const now = new Date();
   const day = now.getDay();
   const h = now.getHours() + now.getMinutes() / 60;
-  const isWeekend = day === 0 || day === 6;
-  const openH = isWeekend ? 10 : 9;
+  const openHour = (d: number) => (d === 0 || d === 6 ? 10 : 9);
   const closeH = 17;
-  if (h >= openH && h < closeH) return { isOpen: true, label: `Ouvert · Ferme à ${closeH}h` };
-  if (h < openH) return { isOpen: false, label: `Fermé · Ouvre à ${openH}h` };
   const dayNames = ["dim.", "lun.", "mar.", "mer.", "jeu.", "ven.", "sam."];
-  const nextDay = (day + 1) % 7;
-  const nextOpenH = nextDay === 0 || nextDay === 6 ? 10 : 9;
-  return { isOpen: false, label: `Fermé · Ouvre ${dayNames[nextDay]} à ${nextOpenH}h` };
+  if (day !== CLOSED_DAY) {
+    const openH = openHour(day);
+    if (h >= openH && h < closeH) return { isOpen: true, label: `Ouvert · Ferme à ${closeH}h` };
+    if (h < openH) return { isOpen: false, label: `Fermé · Ouvre à ${openH}h` };
+  }
+  let nextDay = (day + 1) % 7;
+  if (nextDay === CLOSED_DAY) nextDay = (nextDay + 1) % 7;
+  const prefix = day === CLOSED_DAY ? "Fermé le mardi" : "Fermé";
+  return { isOpen: false, label: `${prefix} · Ouvre ${dayNames[nextDay]} à ${openHour(nextDay)}h` };
 }
 
 export default function Nav() {

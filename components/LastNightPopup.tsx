@@ -103,7 +103,7 @@ export default function LastNightPopup() {
               Petite pause ensuite : les soirées reviennent très prochainement.
             </p>
             <p className="font-sans text-cream/50 text-xs leading-relaxed -mt-5 mb-8">
-              Le brunch continue comme d&apos;habitude, tous les jours en journée.
+              Le brunch continue comme d&apos;habitude, en journée (fermé le mardi).
             </p>
 
             <div className="flex flex-col items-center gap-4">

@@ -10,7 +10,8 @@ const navLinks = [
 ];
 
 const hours = [
-  { days: "Lundi – Vendredi", time: "9h – 17h" },
+  { days: "Lundi, Mercredi – Vendredi", time: "9h – 17h" },
+  { days: "Mardi", time: "Fermé" },
   { days: "Samedi – Dimanche", time: "10h – 17h" },
   { days: "Vendredi – Samedi soir", time: "18h30 – 21h30" },
 ];
