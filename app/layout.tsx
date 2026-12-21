@@ -5,7 +5,6 @@ import Script from "next/script";
 import { SITE_NAME, SITE_URL, restaurantJsonLd } from "@/lib/site";
 import { RESTOMAX_STORE_UID, RESTOMAX_WIDGET_SRC } from "@/lib/booking";
 import BookingWidget from "@/components/BookingWidget";
-import LastNightPopup from "@/components/LastNightPopup";
 
 const cinzel = Cinzel({
   subsets: ["latin"],
@@ -22,7 +21,7 @@ const jost = Jost({
 });
 
 const description =
-  "Brunch fait maison et café de spécialité à Liège (Grivegnée). Carte du soir aux saveurs marocaines le vendredi et samedi, options sans gluten. Lun, Mer–Ven 9h–17h · Week-end 10h–17h · Fermé le mardi.";
+  "Brunch fait maison et café de spécialité à Liège (Grivegnée). Options sans gluten. Lun, Mer–Ven 9h–17h · Week-end 10h–17h · Fermé le mardi.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -89,7 +88,6 @@ export default function RootLayout({
         </Script>
         <Script id="restomaxbook-widget-injector" src={RESTOMAX_WIDGET_SRC} strategy="afterInteractive" />
         <BookingWidget />
-        <LastNightPopup />
       </body>
     </html>
   );

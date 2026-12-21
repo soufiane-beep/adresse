@@ -38,7 +38,6 @@ const hours = [
   { day: "Lundi, Mercredi – Vendredi", time: "09h00 – 17h00" },
   { day: "Mardi", time: "Fermé" },
   { day: "Samedi – Dimanche", time: "10h00 – 17h00" },
-  { day: "Vendredi – Samedi soir", time: "18h30 – 21h30" },
 ];
 
 export default function Info() {
@@ -103,7 +102,7 @@ export default function Info() {
                   Brunch servi jusqu&apos;à 15h
                 </p>
                 <p className="font-sans text-ember text-[11px]">
-                  Dernière soirée de la première édition le samedi 28 novembre. Les soirées reviennent très prochainement.
+                  Les soirées font une courte pause et reviennent très prochainement.
                 </p>
                 {/* Badge ouvert/fermé */}
                 <div className={`inline-flex items-center gap-2 mt-4 px-3 py-1.5 text-[10px] font-sans tracking-wide ${

@@ -86,7 +86,13 @@ body {
   animation-play-state: paused;
 }
 
-/* Restomax Book widget — panel shown as a centered modal on desktop */
+/* Restomax Book widget — floating toggle hidden (our "Réserver" buttons
+   trigger it via openBooking), panel shown as a centered modal on desktop */
+
+iframe[title="restomaxbook-widget-toggle"] {
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
 
 @media (min-width: 640px) {
   #restomaxbook-widget__container:has(iframe[title="restomaxbook-widget"])::before {

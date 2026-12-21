@@ -10,7 +10,7 @@ export const restaurantJsonLd = {
   "@id": `${SITE_URL}/#restaurant`,
   name: SITE_NAME,
   description:
-    "Brunch fait maison et café de spécialité à Liège (Grivegnée). Carte du soir aux saveurs marocaines le vendredi et samedi. Options sans gluten.",
+    "Brunch fait maison et café de spécialité à Liège (Grivegnée). Options sans gluten.",
   url: SITE_URL,
   image: [`${SITE_URL}/opengraph-image.jpg`, `${SITE_URL}/images/A7403214.jpg`],
   logo: `${SITE_URL}/icon-512.png`,
@@ -44,12 +44,6 @@ export const restaurantJsonLd = {
       dayOfWeek: ["Saturday", "Sunday"],
       opens: "10:00",
       closes: "17:00",
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      dayOfWeek: ["Friday", "Saturday"],
-      opens: "18:30",
-      closes: "21:30",
     },
   ],
   sameAs: ["https://www.instagram.com/ladresse86/"],

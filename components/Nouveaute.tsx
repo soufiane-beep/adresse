@@ -3,7 +3,6 @@
 import { useRef } from "react";
 import { motion, useInView } from "framer-motion";
 import Image from "next/image";
-import { BOOKING_URL, handleBookingClick } from "@/lib/booking";
 
 const photos = [
   { src: "/images/soir/A7407031.jpg", alt: "Table dressée pour le service du soir", objectPosition: "center 35%" },
@@ -32,17 +31,17 @@ export default function Nouveaute() {
           >
             <span className="inline-flex items-center gap-2 font-sans font-black text-xs tracking-[0.35em] uppercase bg-ember text-parchment px-4 py-2.5 mb-6">
               <span className="w-2 h-2 rounded-full bg-parchment animate-pulse-slow" />
-              Dernière soirée · Sam. 28 nov.
+              Les soirées · Bientôt de retour
             </span>
             <h2
               className="font-serif text-cream font-light leading-tight mb-8"
               style={{ fontSize: "clamp(2.4rem, 5vw, 4rem)" }}
             >
-              Une dernière nuit,<br />avant de revenir
+              Après le jour,<br />bientôt la nuit
             </h2>
             <div className="w-10 h-px bg-ember mb-8" />
             <p className="font-sans text-cream/55 text-sm leading-relaxed max-w-xs">
-              Ce samedi 28 novembre, de 18h30 à 21h30, on vous sert le dernier soir de la première édition de nos soirées : kémias à partager, Medina Roll doré, formules généreuses et cocktails maison.
+              La première édition de nos soirées est terminée : kémias à partager, Medina Roll doré, formules généreuses et cocktails maison, entre saveurs marocaines et créations signature.
             </p>
             <p className="font-sans text-cream/80 text-sm leading-relaxed max-w-xs mt-4">
               Merci d&apos;être venus si nombreux. Les soirées font une courte pause et reviennent très prochainement.
@@ -72,22 +71,13 @@ export default function Nouveaute() {
               className="mt-12 flex flex-col items-start gap-6"
             >
               <a
-                href={BOOKING_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                onClick={handleBookingClick}
+                href="/menu/soir"
                 className="group relative inline-flex items-center gap-4 font-sans text-[11px] tracking-[0.3em] uppercase"
               >
                 <span className="relative z-10 bg-ember text-parchment px-10 py-5 group-hover:bg-ember-light transition-colors duration-500">
-                  Réserver pour samedi
+                  Découvrir le menu du soir
                 </span>
                 <span className="absolute -bottom-1 -right-1 w-full h-full border border-parchment/20 group-hover:border-ember/40 transition-colors duration-500" />
-              </a>
-              <a
-                href="/menu/soir"
-                className="font-sans text-[11px] tracking-[0.3em] uppercase text-cream/70 border-b border-cream/30 pb-1 hover:text-cream hover:border-ember transition-colors duration-300"
-              >
-                Découvrir le menu du soir
               </a>
             </motion.div>
           </motion.div>

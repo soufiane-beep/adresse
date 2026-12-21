@@ -13,7 +13,6 @@ const hours = [
   { days: "Lundi, Mercredi – Vendredi", time: "9h – 17h" },
   { days: "Mardi", time: "Fermé" },
   { days: "Samedi – Dimanche", time: "10h – 17h" },
-  { days: "Vendredi – Samedi soir", time: "18h30 – 21h30" },
 ];
 
 const InstagramIcon = () => (
@@ -91,7 +90,7 @@ export default function Footer() {
                 Brunch servi jusqu&apos;à 15h
               </p>
               <p className="font-sans text-stone/55 text-[10px] tracking-wide">
-                Soirées : dernière le sam. 28/11, retour très prochainement
+                Soirées : de retour très prochainement
               </p>
             </div>
           </div>
